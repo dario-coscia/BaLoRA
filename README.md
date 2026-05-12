@@ -182,9 +182,13 @@ python vision/benchmark_vision.py
 ## Citation  
 
 ```bibtex
-@article{coscia2025balora,
-  title   = {BaLoRA: Bayesian Low-Rank Adaptation of Large Scale Models},
-  author  = {Coscia, Dario and L{\"o}we, Sindy and Welling, Max},
-  year    = {2025}
+@article{coscia2026balorabayesianlowrankadaptation,
+      title={BaLoRA: Bayesian Low-Rank Adaptation of Large Scale Models}, 
+      author={Dario Coscia and Sindy Löwe and Max Welling},
+      year={2026},
+      eprint={2605.08110},
+      archivePrefix={arXiv},
+      primaryClass={cs.LG},
+      url={https://arxiv.org/abs/2605.08110}, 
 }
 ```
